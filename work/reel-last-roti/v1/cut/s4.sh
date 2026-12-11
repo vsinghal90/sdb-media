@@ -1,0 +1,1 @@
+python3 cut/zimg.py papa eve "An Indian man about 55 with a grey moustache and spectacles in a white cotton kurta sitting at a small wooden dining table next to the kitchen, a steel thali in front of him with dal, sabzi and salad; a woman's hand places a hot puffed wheat roti on his plate; he smiles."

@@ -1,0 +1,1 @@
+python3 cut/zimg.py mom eve "An Indian woman about 50 in a simple cotton salwar kameez with a dupatta, standing at the steel gas stove, puffing a round wheat roti directly on the blue gas flame with steel tongs, a black iron tawa beside it, warm smile, looking towards someone off camera."

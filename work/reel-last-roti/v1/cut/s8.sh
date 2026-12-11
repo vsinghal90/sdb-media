@@ -1,0 +1,1 @@
+python3 cut/zimg.py bite night "A young Indian man about 25 with messy sleepy hair in a plain grey t-shirt, standing at the kitchen counter, holding a rolled-up wheat roti in his hand and taking a big happy bite, eyes closed in joy."

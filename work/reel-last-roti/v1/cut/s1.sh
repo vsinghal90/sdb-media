@@ -1,0 +1,1 @@
+python3 cut/zimg.py hook eve "Close view from slightly above into an open round stainless steel insulated roti casserole with its lid lifted open, standing on the wooden counter; inside, at the bottom, lies one single soft round wheat roti, alone. A tawa on the gas stove blurred behind." 

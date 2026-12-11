@@ -1,0 +1,1 @@
+python3 cut/zimg.py alone dark "A closed round stainless steel roti casserole standing alone in the middle of the wooden counter, clean washed steel plates on a dish rack, the stove off, empty kitchen, lonely mood."

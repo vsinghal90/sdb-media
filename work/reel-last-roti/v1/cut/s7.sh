@@ -1,0 +1,1 @@
+python3 cut/zimg.py roll night "Top-down close-up on the wooden counter: an Indian man's hands spreading ghee with a steel spoon on one round wheat roti, white sugar sprinkled over it, a small steel katori of ghee and a steel bowl of sugar beside it."

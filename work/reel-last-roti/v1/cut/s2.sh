@@ -1,0 +1,1 @@
+python3 cut/zimg.py take eve "Close-up of a young Indian man's hand lifting a fresh soft round wheat roti off the top of a stack of rotis inside an open round stainless steel casserole on the wooden counter."

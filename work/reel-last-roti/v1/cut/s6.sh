@@ -1,0 +1,1 @@
+python3 cut/zimg.py lid night "Dark kitchen lit only by a phone torch beam, a young Indian man's hand lifts the lid of a round stainless steel casserole on the wooden counter, one soft wheat roti inside lit by the torch."
