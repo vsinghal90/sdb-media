@@ -1,7 +1,7 @@
-# Usage: python3 build.py [out] -> last-roti-pov-reel_v2_121226.html (preview with music picker)
+# Usage: python3 build.py [out] -> last-roti-pov-reel_v2d_121226.html (preview with music picker)
 import base64,json,os,sys
 H=os.path.dirname(os.path.abspath(__file__))
-OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(H,'last-roti-pov-reel_v2_121226.html')
+OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(H,'last-roti-pov-reel_v2d_121226.html')
 d=lambda f,m:'data:%s;base64,'%m+base64.b64encode(open(os.path.join(H,f),'rb').read()).decode()
 h=open(os.path.join(H,'reel.template.html')).read()
 S=json.load(open(os.path.join(H,'cut/segments.json')))
@@ -15,7 +15,7 @@ M=[('A','Sarangi Moon (Pixabay, Turning_Pages)','sarangi and sitar on a gentle g
    ('B','Dilli ki Dhoop (Pixabay, kaazoom)','slow sitar and tabla lo-fi, cosy late-night kitchen feel. Free Pixabay licence, no Content ID'),
    ('C','Mumbai Monsoon Reverie (Pixabay, kissan4)','warm sitar, tabla and flute, cosy home feel. Free Pixabay licence, no Content ID'),
    ('D','Sarod and Flute Raga (Pixabay, bineleyas)','sarod and bansuri raga, calm and soulful. Free Pixabay licence, no Content ID')]
-rep['MUS']=json.dumps([{'id':i,'name':n,'note':t,'src':d('build/mix-%s.mp3'%i,'audio/mpeg')} for i,n,t in M])
+rep['MUS']=json.dumps([{'id':i,'name':n,'note':t,'src':d('build/mix-%s.mp3'%(i+'2' if i=='A' else i),'audio/mpeg')} for i,n,t in M])
 rep['PLAYFAIR']=d('build/playfair-700-latin.woff2','font/woff2')
 for k,v in rep.items(): h=h.replace('{{%s}}'%k,v)
 assert '{{' not in h.replace('${','')

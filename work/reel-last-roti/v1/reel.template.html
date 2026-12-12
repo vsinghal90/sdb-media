@@ -81,10 +81,10 @@ function render(){
   const inA=(...ks)=>ks.some(inS);
   const big=(l1,k,l3,a,b,kt,opt={})=>`<div class="stack" style="top:${opt.top||250}px;opacity:${opt.hold?1:vis(a,b)}">
       ${l1?`<div class="ol D" style="font-size:${opt.s1||78}px">${l1}</div>`:''}
-      <div class="olr D" style="font-size:${opt.ks||136}px;line-height:1.08;transform:scale(${opt.hold?1:pop(kt)});opacity:${opt.hold?1:vis(kt,b)}">${k}</div>
+      <div class="olr D" style="font-size:${opt.ks||136}px;line-height:1.08;transform:scale(${opt.kscale?(t<0.35?1.12-ease(t/0.35)*0.12:1):(opt.hold?1:pop(kt))});opacity:${opt.hold?1:vis(kt,b)}">${k}</div>
       ${opt.ul?'<div class="uline" style="width:360px;margin:22px 0 6px"></div>':''}
       ${l3?`<div class="ol T" style="font-size:${opt.s3||60}px;margin-top:6px;opacity:${opt.hold?1:vis(opt.t3||kt+0.5,b)}">${l3}</div>`:''}</div>`;
-  if((t<5.35))html+=big('Stop wasting the','LAST ROTI','Nobody sees it.<br>It remembers <span class="g">every night.</span>',0,5.35,0,{hold:1,ul:1,ks:150});
+  if((t<5.35))html+=big('Stop wasting the','LAST ROTI',`<span style="opacity:${t<0.05?1:vis(2.0,5.35)}">Nobody sees it.<br>It remembers <span class="g">every night.</span></span>`,0,5.35,0,{hold:1,ul:1,ks:158,kscale:1});
   if((t>=5.35&&t<8.55))html+=big('POV: you are the','LAST ROTI','bottom of the <span class="g">dabba</span>',5.35,8.3,6.0);
   if(inS('bhaiya'))html+=big('Bhaiya took the','FRESH ONE','',8.55,12.05,10.6);
   if(inS('mom'))html+=big('"Ruko,','GARAM','bana deti hoon!"',12.3,13.95,12.55,{t3:12.9});
