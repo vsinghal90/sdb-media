@@ -7,7 +7,7 @@ for j,(k,a,b) in enumerate(S):
   ins+=['-i',f'b1080/seg_{k}.mp4']; fc+=f'[{j}]trim=0:{b-a:.3f},setpts=PTS-STARTPTS,fps=30,setsar=1[s{j}];'
 n=len(S)
 fc+=''.join(f'[s{j}]' for j in range(n))+f'concat=n={n}:v=1:a=0[bg];[{n}]format=rgba[ov];[bg][ov]overlay=0:0:format=auto,format=yuv420p[v]'
-os.makedirs('final',exist_ok=True); out=f'final/last-roti-pov_v1-music{L}_111226.mp4'
+os.makedirs('final',exist_ok=True); out=f'final/last-roti-pov_v2-music{L}_121226.mp4'
 subprocess.run(['ffmpeg','-v','error','-y',*ins,'-framerate','30','-i','ov/o_%04d.png','-i',f'build/mix-{L}.mp3','-filter_complex',fc,'-map','[v]','-map',f'{n+1}:a','-c:v','libx264','-crf','18','-preset','medium','-profile:v','high','-pix_fmt','yuv420p','-c:a','aac','-b:a','192k','-ar','48000','-t','34.0','-movflags','+faststart',out],check=True)
 subprocess.run(['ffmpeg','-v','error','-y','-ss','1.2','-i',out,'-frames:v','1','-q:v','2',out.replace('.mp4','_cover.jpg')],check=True)
 print(out)

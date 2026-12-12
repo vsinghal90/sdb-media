@@ -1,7 +1,7 @@
-# Usage: python3 build.py [out] -> last-roti-pov-reel_v1_111226.html (preview with music picker)
+# Usage: python3 build.py [out] -> last-roti-pov-reel_v2_121226.html (preview with music picker)
 import base64,json,os,sys
 H=os.path.dirname(os.path.abspath(__file__))
-OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(H,'last-roti-pov-reel_v1_111226.html')
+OUT=sys.argv[1] if len(sys.argv)>1 else os.path.join(H,'last-roti-pov-reel_v2_121226.html')
 d=lambda f,m:'data:%s;base64,'%m+base64.b64encode(open(os.path.join(H,f),'rb').read()).decode()
 h=open(os.path.join(H,'reel.template.html')).read()
 S=json.load(open(os.path.join(H,'cut/segments.json')))
