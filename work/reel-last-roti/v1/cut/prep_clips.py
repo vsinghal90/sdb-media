@@ -14,7 +14,7 @@ for k,(a,b,sp) in S.items():
   spd=sp.get('speed',1.0); zp=sp.get('zp',0.04); fr=int(ln*30)
   # upscale 2x, then animated crop via zoompan-like crop expressions
   crop=(f"scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},"
-        f"zoompan=z='{z}+{zp}*on/{fr}':x='max(0,min(iw-iw/zoom,iw*{cx}-iw/zoom/2))':y='max(0,min(ih-ih/zoom,ih*{cy}-ih/zoom/2))':d=1:s={W}x{H}:fps=30")
+        f"zoompan=z='{sp.get("zexpr",str(z)+"+"+str(zp)+"*on/"+str(fr))}':x='max(0,min(iw-iw/zoom,iw*({sp.get("cxexpr",cx)})-iw/zoom/2))':y='max(0,min(ih-ih/zoom,ih*{cy}-ih/zoom/2))':d=1:s={W}x{H}:fps=30")
   fc=f"[0]setpts=PTS/{spd},fps=30,{crop},{GRADE}[v0];[1]scale={W}:{H}[d];[v0][d]overlay=0:0[v]"
   subprocess.run(['ffmpeg','-v','error','-y','-ss',str(sp['st']),'-t',f'{ln*spd+0.3:.2f}','-i',sp['clip'],'-i','cut/textdark.png','-filter_complex',fc,'-map','[v]','-t',f'{ln:.2f}','-an','-c:v','libx264','-crf',Q,'-preset','medium','-pix_fmt','yuv420p','-movflags','+faststart',out],check=True)
   print(k,'ok',flush=True)
