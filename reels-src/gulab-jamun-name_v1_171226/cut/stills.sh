@@ -1,0 +1,9 @@
+python3 cut/zimg.py syrup "Close-up of a steel bowl full of glossy dark brown round gulab jamun soaking in light golden sugar syrup on the wooden counter, a steel spoon resting in the bowl, syrup glistening."
+python3 cut/zimg.py bite "An Indian woman's hand with a thin gold bangle lifting one glossy dark brown gulab jamun dripping sugar syrup on a steel spoon, above a steel katori of gulab jamuns on the wooden counter. Hand only, no face."
+python3 cut/zimg.py rosesyrup "A small clear glass bottle pouring rose water into a steel pan of clear bubbling sugar syrup on the steel gas stove, a few loose pink rose petals on the counter beside the stove."
+python3 cut/zimg.py jamun "A steel plate heaped with fresh ripe jamun fruit, the Indian black plum (Syzygium cumini): glossy deep purple-black small oval berries with a few green leaves, on the wooden counter."
+python3 cut/zimg.py side "On the wooden counter, a small steel plate with three fresh jamun fruits (glossy dark purple-black oval Indian black plums) placed beside three fried gulab jamuns of the same size and dark brown colour, close-up."
+python3 cut/zimg.py fry "Close-up of pale round khoya balls frying in hot ghee in a black iron kadai on the steel gas stove, some turning golden brown, gentle bubbles."
+python3 cut/zimg.py khoya "Close-up of an Indian woman's hands rolling soft pale cream khoya dough into small smooth balls over a steel plate on the wooden counter, a heap of crumbled khoya beside it. Hands only, no face."
+python3 cut/zimg.py persian "Close-up of golden deep-fried round dough balls glistening with honey on an old engraved brass plate, honey dripping from a wooden dipper, on a dark carved wooden table, warm oil-lamp light, rich old-world mood." plain
+python3 cut/zimg.py serve "Close-up of a small white ceramic bowl with three glossy dark brown gulab jamuns in syrup, garnished with a few slivers of pistachio, on the wooden counter, steam rising gently."

@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Gulab jamun has no gulab and no jamun</title>
+<meta name="claude:search" content="A vertical short-video preview of a food history explainer on where the name gulab jamun comes from: gul plus aab means rose water for the syrup, and jamun is the dark Indian fruit it looks like. The reel plays with on-screen words over food shots, and a side panel switches between three music options.">
+<style>
+@font-face{font-family:'SDB Display';font-weight:700;src:url({{PLAYFAIR}}) format('woff2')}
+:root{--cream:#F8F5F2;--ink:#FFF8F0;--brown:#4E342E;--green:#34A853;--red:#EA4335;--lgreen:#7fd896}
+html,body{margin:0;background:#111;height:100%;overflow:hidden}
+#wrap{position:fixed;inset:0;display:flex;gap:14px;padding:12px;box-sizing:border-box;justify-content:center}
+#view{flex:1;max-width:calc((100vh - 24px)*0.5625);min-width:0;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#stage{flex:none;position:relative;width:1080px;height:1920px;overflow:hidden;transform-origin:center;background:#1b130e;font-family:"Trebuchet MS",sans-serif;cursor:pointer}
+.abs{position:absolute}
+#scene{position:absolute;inset:0;overflow:hidden}
+.vid{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;display:none;background:#000}
+#scene img{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.stack{position:absolute;left:60px;width:960px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.stack>div{line-height:1.08}
+/* 25 Nov text rule: no band or scrim, thick brown outline + tight shadow only */
+.ol{color:var(--ink);paint-order:stroke fill;-webkit-text-stroke:12px var(--brown);text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 5px rgba(0,0,0,.6)}
+.olr{color:var(--red);paint-order:stroke fill;-webkit-text-stroke:14px var(--brown);text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 5px rgba(0,0,0,.6)}
+.g{color:var(--lgreen)}
+.olg{color:var(--lgreen);paint-order:stroke fill;-webkit-text-stroke:14px var(--brown);text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 5px rgba(0,0,0,.6)}
+.uline{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--green) 50%,var(--red) 50%)}
+.D{font-family:'SDB Display',Georgia,serif;font-weight:700}
+.T{font-family:'Trebuchet MS',sans-serif;font-weight:700}
+.badge{display:inline-block;background:var(--red);color:#fff;font:700 64px "Trebuchet MS",sans-serif;padding:8px 34px;border-radius:44px;border:6px solid var(--brown);box-shadow:0 6px 16px rgba(0,0,0,.5);margin-bottom:14px}
+#mark{left:70px;top:1300px;width:112px;height:112px;border-radius:50%;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.45);opacity:.92}
+#mark img{width:100%;display:block}
+#pill{left:50%;top:236px;transform:translateX(-50%);padding:14px 26px;background:var(--cream);border-radius:22px;box-shadow:0 4px 14px rgba(0,0,0,.4);opacity:0}
+#pill img{display:block;width:520px}
+#strip{left:150px;top:870px;width:780px;height:96px;box-sizing:border-box;background:var(--cream);border-radius:48px;box-shadow:0 6px 18px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;gap:22px;opacity:0}
+#strip span{font:700 34px 'Trebuchet MS',sans-serif;color:var(--brown)}
+#strip img{height:46px;display:block}
+#safe{position:absolute;inset:0;pointer-events:none;z-index:99}
+#safe div{position:absolute;outline:3px dashed #0f0}
+#safe[hidden]{display:none!important}
+#panel{width:310px;flex:none;overflow:auto;color:#fff;font:700 22px sans-serif;background:#1d1a17;border-radius:16px;padding:16px;box-sizing:border-box}
+#panel .sub{font:400 14px sans-serif;color:#bbb;margin-top:4px}
+.mus{display:grid;gap:8px;margin:14px 0}
+.mus label{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;font:600 16px sans-serif;cursor:pointer;text-align:left}
+.mus small{display:block;font-weight:400;color:#ccc;font-size:13px}
+.ctl{display:flex;gap:8px;margin-top:4px}
+.ctl button{flex:1;font:700 18px sans-serif;padding:12px;border-radius:30px;border:0;color:#fff;cursor:pointer}
+#go{background:#34A853}#rs{background:#444}
+#seek{width:100%;margin-top:12px;accent-color:#34A853}
+#tm{font:400 13px sans-serif;color:#bbb;font-variant-numeric:tabular-nums}
+@media (max-aspect-ratio:4/5){#wrap{flex-direction:column;padding:8px;gap:8px}#view{max-width:none}#panel{width:auto;max-height:42vh;padding:12px}.mus{margin:8px 0}}
+</style></head><body>
+<div id="wrap"><div id="view"><div id="stage">
+  <div id="scene"></div>
+  {{VIDS}}
+  <div id="layer"></div>
+  <div id="safe" hidden><div style="left:60px;top:230px;width:960px;height:1210px"></div><div style="left:850px;top:900px;width:170px;height:540px;outline-color:#f0f"></div></div>
+</div></div>
+<div id="panel">Gulab jamun: no roses, no jamun · v1
+  <div class="sub">Food history explainer for Thu 17 Dec, 19:00 IST. Hinglish voice (Gnani Shivani, every line word-checked), English key words on screen. Gulab = gul (flower) + aab (water), the rose water in the syrup; jamun = the dark Indian fruit it matches in size and colour; roots believed to be a Persian fried-dough sweet in honey, India swapped in khoya. Loops back to the hook. 35.5 s. Real Mixkit rose clips plus AI food stills made in ChatGPT in our home-kitchen look, so the AI label goes on. No logo, no end card, no dish of ours. Pick the music below (voice is mixed in).</div>
+  <div class="mus" id="mpick"></div>
+  <div class="ctl"><button id="go">▶ Play</button><button id="rs">↺ Restart</button></div>
+  <input id="seek" type="range" min="0" max="35.5" step="0.05" value="0"><div id="tm">0.0 / 35.5 s</div>
+  <label class="sub" style="display:block;margin-top:8px"><input type="checkbox" id="lp" checked> loop</label>
+  <label class="sub" style="display:block"><input type="checkbox" id="sf"> show safe zone</label>
+</div></div>
+<script>
+const MUS={{MUS}};
+const $=id=>document.getElementById(id);
+// segments (s), timed to the voice lines; each plays its own pre-cut clip from 0
+const S={"hook1": [0, 1.5], "hook2": [1.5, 3.4], "where1": [3.4, 4.75], "gul1": [4.75, 7.35], "gul2": [7.35, 10.0], "rose1": [10.0, 12.15], "rose2": [12.15, 14.4], "jamun1": [14.4, 15.75], "jamun2": [15.75, 17.05], "size1": [17.05, 19.05], "size2": [19.05, 21.25], "roots1": [21.25, 23.85], "roots2": [23.85, 26.6], "khoya1": [26.6, 28.95], "khoya2": [28.95, 31.0], "end1": [31.0, 35.5]};
+function showClip(){let on=null,ct=0;for(const k in S){if(inS(k)){on=k;ct=t-S[k][0];}}
+  document.querySelectorAll('.vid').forEach(v=>{const me=v.id==='v_'+on;v.style.display=me?'block':'none';
+    if(me){if(Math.abs(v.currentTime-ct)>(playing?0.25:0.02))v.currentTime=ct;if(playing&&v.paused)v.play().catch(()=>{});if(!playing&&!v.paused)v.pause();}else if(!v.paused)v.pause();});}
+const TOTAL=35.5;
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const ramp=(t,a,d)=>clamp((t-a)/d);
+let t=0,playing=false,t0=0,cur=null;
+const inS=k=>t>=S[k][0]&&t<S[k][1];
+// a line shows only while its voice line plays (start a, end b), fades in fast
+const vis=(a,b)=>t>=a&&t<b+0.25?Math.min(1,(t-a)/0.12):0;
+function render(){
+  let html='';
+  const pop=a=>0.8+0.2*ease(ramp(t,a,.25));
+  const inA=(...ks)=>ks.some(inS);
+  if(inA('hook1','hook2'))html+=`<div class="stack" style="top:250px">
+      <div class="ol D" style="font-size:84px">Gulab jamun has</div>
+      <div class="olr D" style="font-size:150px;line-height:1.0">NO ROSES</div>
+      <div class="uline" style="width:420px;margin:10px 0 8px"></div>
+      <div class="ol T" style="font-size:72px;margin-top:6px">and no <span class="g">JAMUN</span></div></div>`;
+  const blk=(a,b,l1,big,l3,bt,sz=130,t3,bc='olr')=>`<div class="stack" style="top:250px;opacity:${vis(a,b)}">
+      <div class="ol D" style="font-size:72px">${l1}</div>
+      <div class="${bc} D" style="font-size:${sz}px;line-height:1.05;transform:scale(${pop(bt)});opacity:${vis(bt,b)}">${big}</div>
+      ${l3?`<div class="ol T" style="font-size:60px;margin-top:8px;opacity:${vis(t3||bt+0.5,b)}">${l3}</div>`:''}</div>`;
+  if(inA('where1'))html+=blk(3.45,4.75,"So where's the",'NAME','from?',3.45,150,3.85);
+  if(inA('gul1','gul2'))html+=blk(4.8,9.95,'Gulab = 2 Persian words','GUL = FLOWER','AAB = WATER',6.35,120,8.35,'olg');
+  if(inA('rose1','rose2'))html+=blk(10.1,14.35,'Gul + aab =','ROSE WATER','in the sugar <span class="g">SYRUP</span>',10.85,130,12.15,'olg');
+  if(inA('jamun1','jamun2'))html+=blk(14.45,17.0,'And JAMUN?','THIS FRUIT','',15.45,140,undefined,'olg');
+  if(inA('size1','size2'))html+=blk(17.1,21.2,'Fried, the sweet gets the','SAME SHAPE','and a dark <span class="g">COLOUR</span> like it',18.05,140,19.35);
+  if(inA('roots1','roots2'))html+=blk(21.3,26.55,'Its roots: believed to be a','PERSIAN SWEET','fried dough balls in <span class="g">HONEY</span>',22.85,120,24.45);
+  if(inA('khoya1','khoya2'))html+=blk(26.65,30.95,'The story goes, India used','KHOYA','thickened milk = <span class="g">GULAB JAMUN</span>',28.1,170,29.5);
+  if(inA('end1'))html+=`<div class="stack" style="top:250px;opacity:${vis(31.1,35.5)}">
+      <div class="ol D" style="font-size:66px">Send this to whoever thinks<br>it has roses in it</div>
+      <div class="ol T" style="font-size:80px;margin-top:18px;opacity:${vis(33.05,35.5)}">No <span class="g">ROSES</span>.</div>
+      <div class="olr D" style="font-size:140px;line-height:1.0;transform:scale(${pop(33.55)});opacity:${vis(33.55,35.5)}">No JAMUN.</div></div>`;
+  showClip();$('layer').innerHTML=html;
+  $('seek').value=t;$('tm').textContent=t.toFixed(1)+' / '+TOTAL.toFixed(1)+' s';
+}
+function fit(){const v=$('view');const s=Math.min(v.clientWidth/1080,v.clientHeight/1920);$('stage').style.transform=`scale(${s})`}
+addEventListener('resize',fit);fit();
+// music picker: one <audio> per option (voice is mixed in); switching keeps the same moment
+$('mpick').innerHTML=MUS.map((m,i)=>`<label><input type="radio" name="m" value="${i}" ${i?'':'checked'}><span><b>${m.id}</b> ${m.name}<small>${m.note}</small></span></label>`).join('');
+const AU=MUS.map(m=>{const a=new Audio(m.src);a.preload='auto';return a});
+const sel=()=>+document.querySelector('input[name=m]:checked').value;
+function stop(){playing=false;AU.forEach(a=>a.pause());$('go').textContent='▶ Play'}
+function play(){if(t>=TOTAL-0.05)t=0;AU.forEach(a=>a.pause());cur=AU[sel()];cur.currentTime=t;cur.play();t0=performance.now()-t*1000;playing=true;$('go').textContent='❚❚ Pause';loop()}
+function loop(){if(!playing)return;t=(performance.now()-t0)/1000;if(t>=TOTAL){if($('lp').checked){t=0;cur.currentTime=0;cur.play();t0=performance.now()}else{t=TOTAL-0.01;stop()}}render();requestAnimationFrame(loop)}
+document.querySelectorAll('input[name=m]').forEach(r=>r.onchange=()=>{if(playing)play()});
+$('go').onclick=()=>playing?stop():play();
+$('rs').onclick=()=>{t=0;play()};
+$('stage').onclick=()=>playing?stop():play();
+$('seek').oninput=e=>{t=+e.target.value;if(playing)play();else render()};
+$('sf').onchange=e=>$('safe').hidden=!e.target.checked;
+const q=new URLSearchParams(location.hash.slice(1));
+if(q.get('t'))t=+q.get('t');
+if(location.hash.includes('safe')){$('safe').hidden=false;$('sf').checked=true}
+render();
+</script></body></html>
