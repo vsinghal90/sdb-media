@@ -1,0 +1,215 @@
+[
+ {
+  "k": "hook1",
+  "a": 0,
+  "b": 1.3,
+  "type": "still",
+  "src": "src/horde/e2.png",
+  "mode": "zoom",
+  "p": [
+   1.45,
+   1.6,
+   0.28,
+   0.32
+  ],
+  "old": false
+ },
+ {
+  "k": "hook2",
+  "a": 1.3,
+  "b": 2.6,
+  "type": "still",
+  "src": "src/horde/h3.png",
+  "mode": "zoom",
+  "p": [
+   1.12,
+   1.0,
+   0.5,
+   0.5
+  ],
+  "old": false
+ },
+ {
+  "k": "hook3",
+  "a": 2.6,
+  "b": 5.15,
+  "type": "clip",
+  "src": "src/stock/tadka_clean.mp4",
+  "st": 2.4,
+  "speed": 1.0
+ },
+ {
+  "k": "heat1",
+  "a": 5.15,
+  "b": 7.0,
+  "type": "still",
+  "src": "src/horde/k1.png",
+  "mode": "zoom",
+  "p": [
+   1.0,
+   1.1,
+   0.5,
+   0.55
+  ],
+  "old": true
+ },
+ {
+  "k": "heat2",
+  "a": 7.0,
+  "b": 8.8,
+  "type": "still",
+  "src": "src/horde/k2.png",
+  "mode": "zoom",
+  "p": [
+   1.1,
+   1.0,
+   0.5,
+   0.5
+  ],
+  "old": true
+ },
+ {
+  "k": "word1",
+  "a": 8.8,
+  "b": 11.8,
+  "type": "still",
+  "src": "src/horde/w1.png",
+  "mode": "zoom",
+  "p": [
+   1.0,
+   1.12,
+   0.5,
+   0.6
+  ],
+  "old": true
+ },
+ {
+  "k": "ori1",
+  "a": 11.8,
+  "b": 15.4,
+  "type": "still",
+  "src": "src/horde/o1.png",
+  "mode": "zoom",
+  "p": [
+   1.0,
+   1.12,
+   0.5,
+   0.5
+  ],
+  "old": false
+ },
+ {
+  "k": "ship1",
+  "a": 15.4,
+  "b": 17.1,
+  "type": "still",
+  "src": "src/horde/s1.png",
+  "mode": "zoom",
+  "p": [
+   1.0,
+   1.1,
+   0.5,
+   0.5
+  ],
+  "old": true
+ },
+ {
+  "k": "ship2",
+  "a": 17.1,
+  "b": 18.8,
+  "type": "still",
+  "src": "src/horde/s2.png",
+  "mode": "zoom",
+  "p": [
+   1.1,
+   1.0,
+   0.5,
+   0.55
+  ],
+  "old": true
+ },
+ {
+  "k": "spr1",
+  "a": 18.8,
+  "b": 21.0,
+  "type": "still",
+  "src": "src/horde/p1.png",
+  "mode": "zoom",
+  "p": [
+   1.0,
+   1.1,
+   0.5,
+   0.5
+  ],
+  "old": true
+ },
+ {
+  "k": "spr2",
+  "a": 21.0,
+  "b": 23.3,
+  "type": "still",
+  "src": "src/horde/p2.png",
+  "mode": "zoom",
+  "p": [
+   1.1,
+   1.0,
+   0.5,
+   0.55
+  ],
+  "old": true
+ },
+ {
+  "k": "today1",
+  "a": 23.3,
+  "b": 25.2,
+  "type": "still",
+  "src": "src/horde/t1.png",
+  "mode": "zoom",
+  "p": [
+   1.0,
+   1.12,
+   0.5,
+   0.5
+  ],
+  "old": false
+ },
+ {
+  "k": "today2",
+  "a": 25.2,
+  "b": 27.2,
+  "type": "still",
+  "src": "src/horde/t2.png",
+  "mode": "zoom",
+  "p": [
+   1.1,
+   1.0,
+   0.5,
+   0.5
+  ],
+  "old": false
+ },
+ {
+  "k": "end1",
+  "a": 27.2,
+  "b": 30.4,
+  "type": "clip",
+  "src": "src/stock/tadka_clean.mp4",
+  "st": 0.0,
+  "speed": 0.85
+ },
+ {
+  "k": "end2",
+  "a": 30.4,
+  "b": 34.0,
+  "type": "still",
+  "src": "src/horde/e2.png",
+  "mode": "zoom",
+  "p": [
+   1.0,
+   1.08,
+   0.5,
+   0.55
+  ],
+  "old": false
+ }
+]

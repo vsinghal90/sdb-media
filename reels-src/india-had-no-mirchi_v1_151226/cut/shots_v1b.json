@@ -1,0 +1,227 @@
+[
+{
+"k": "hook1",
+"a": 0,
+"b": 2.3,
+"type": "clip",
+"src": "src/stock/06-stuffing_pexels-35161733.mp4",
+"st": 4.0,
+"cx": 0.45
+},
+{
+"k": "hook2",
+"a": 2.3,
+"b": 4.75,
+"type": "clip",
+"src": "src/stock/canva_paratha.mp4",
+"st": 0.3
+},
+{
+"k": "ori1",
+"a": 4.75,
+"b": 6.6,
+"type": "still",
+"src": "src/ai/o1.jpg",
+"mode": "zoom",
+"p": [
+1.0,
+1.1,
+0.5,
+0.6
+],
+"old": false
+},
+{
+"k": "ori2",
+"a": 6.6,
+"b": 8.45,
+"type": "still",
+"src": "src/ai/o2.jpg",
+"mode": "zoom",
+"p": [
+1.0,
+1.08,
+0.5,
+0.7
+],
+"old": false
+},
+{
+"k": "ship1",
+"a": 8.45,
+"b": 10.9,
+"type": "still",
+"src": "src/ai/s1.jpg",
+"mode": "zoom",
+"p": [
+1.0,
+1.08,
+0.5,
+0.5
+],
+"old": true
+},
+{
+"k": "ship2",
+"a": 10.9,
+"b": 13.3,
+"type": "still",
+"src": "src/ai/s2.jpg",
+"mode": "zoom",
+"p": [
+1.0,
+1.08,
+0.5,
+0.5
+],
+"old": true
+},
+{
+"k": "feast1",
+"a": 13.3,
+"b": 15.4,
+"type": "still",
+"src": "src/pexels/19149589.jpg",
+"mode": "pan",
+"p": [
+0.3,
+0.6
+],
+"old": true
+},
+{
+"k": "feast2",
+"a": 15.4,
+"b": 17.6,
+"type": "still",
+"src": "src/ai/f2.jpg",
+"mode": "zoom",
+"p": [
+1.0,
+1.08,
+0.5,
+0.55
+],
+"old": true
+},
+{
+"k": "slow1",
+"a": 17.6,
+"b": 19.3,
+"type": "still",
+"src": "src/ai/sl1.jpg",
+"mode": "zoom",
+"p": [
+1.0,
+1.08,
+0.5,
+0.6
+],
+"old": true
+},
+{
+"k": "slow2",
+"a": 19.3,
+"b": 21.0,
+"type": "still",
+"src": "src/pexels/35894304.jpg",
+"mode": "pan",
+"p": [
+0.25,
+0.5
+],
+"old": true
+},
+{
+"k": "brit1",
+"a": 21.0,
+"b": 23.0,
+"type": "still",
+"src": "src/ai/b1.jpg",
+"mode": "zoom",
+"p": [
+1.0,
+1.1,
+0.5,
+0.7
+],
+"old": true
+},
+{
+"k": "brit2",
+"a": 23.0,
+"b": 25.0,
+"type": "still",
+"src": "src/ai/b2.jpg",
+"mode": "zoom",
+"p": [
+1.0,
+1.08,
+0.5,
+0.6
+],
+"old": true
+},
+{
+"k": "spread1",
+"a": 25.0,
+"b": 26.7,
+"type": "still",
+"src": "src/pexels/17358983.jpg",
+"mode": "zoom",
+"p": [
+1.0,
+1.1,
+0.5,
+0.45
+]
+},
+{
+"k": "spread2",
+"a": 26.7,
+"b": 28.3,
+"type": "still",
+"src": "src/ai/sp1.jpg",
+"mode": "zoom",
+"p": [
+1.15,
+1.25,
+0.4,
+0.78
+],
+"old": false
+},
+{
+"k": "par1",
+"a": 28.3,
+"b": 30.3,
+"type": "clip",
+"src": "src/stock/05-belan_pexels-40993452.mp4",
+"st": 3.0
+},
+{
+"k": "par2",
+"a": 30.3,
+"b": 32.3,
+"type": "clip",
+"src": "src/stock/06-stuffing_pexels-35161733.mp4",
+"st": 11.0,
+"cx": 0.5
+},
+{
+"k": "end1",
+"a": 32.3,
+"b": 34.8,
+"type": "clip",
+"src": "src/stock/canva_paratha.mp4",
+"st": 4.2
+},
+{
+"k": "end2",
+"a": 34.8,
+"b": 37.2,
+"type": "clip",
+"src": "src/stock/canva_paratha.mp4",
+"st": 8.5
+}
+]
