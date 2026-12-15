@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japan but in India: food edition</title>
+<meta name="claude:search" content="Preview of a 36-second vertical comedy reel comparing four famous Japanese food rituals with everyday Indian homes: bento box and the steel tiffin, the tea ceremony and the tapri chai pour, omakase and mummy serving one hot roti at a time, and mottainai (never waste food) against yesterday's dal becoming today's paratha. Press play to watch with voiceover and pick one of four background music options.">
+<style>
+@font-face{font-family:'SDB Display';font-weight:700;src:url({{PLAYFAIR}}) format('woff2')}
+:root{--cream:#F8F5F2;--ink:#FFF8F0;--brown:#4E342E;--green:#34A853;--red:#EA4335;--lgreen:#7fd896}
+html,body{margin:0;background:#111;height:100%;overflow:hidden}
+#wrap{position:fixed;inset:0;display:flex;gap:14px;padding:12px;box-sizing:border-box;justify-content:center}
+#view{flex:1;max-width:calc((100vh - 24px)*0.5625);min-width:0;min-height:0;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+#stage{flex:none;position:relative;width:1080px;height:1920px;overflow:hidden;transform-origin:center;background:#1b130e;font-family:"Trebuchet MS",sans-serif;cursor:pointer}
+.abs{position:absolute}
+#scene{position:absolute;inset:0;overflow:hidden}
+.vid{position:absolute;left:0;top:0;width:1080px;height:1920px;object-fit:cover;display:none;background:#000}
+#scene img{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}
+.stack{position:absolute;left:60px;width:960px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.stack>div{line-height:1.08}
+/* 25 Nov text rule: no band or scrim, thick brown outline + tight shadow only */
+.ol{color:var(--ink);paint-order:stroke fill;-webkit-text-stroke:12px var(--brown);text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 5px rgba(0,0,0,.6)}
+.olr{color:var(--red);paint-order:stroke fill;-webkit-text-stroke:14px var(--brown);text-shadow:0 1px 2px rgba(0,0,0,.9),0 0 5px rgba(0,0,0,.6)}
+.g{color:var(--lgreen)}
+.uline{height:14px;border-radius:7px;background:linear-gradient(90deg,var(--green) 50%,var(--red) 50%)}
+.D{font-family:'SDB Display',Georgia,serif;font-weight:700}
+.T{font-family:'Trebuchet MS',sans-serif;font-weight:700}
+.badge{display:inline-block;background:var(--red);color:#fff;font:700 64px "Trebuchet MS",sans-serif;padding:8px 34px;border-radius:44px;border:6px solid var(--brown);box-shadow:0 6px 16px rgba(0,0,0,.5);margin-bottom:14px}
+#mark{left:70px;top:1300px;width:112px;height:112px;border-radius:50%;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,.45);opacity:.92}
+#mark img{width:100%;display:block}
+#pill{left:50%;top:236px;transform:translateX(-50%);padding:14px 26px;background:var(--cream);border-radius:22px;box-shadow:0 4px 14px rgba(0,0,0,.4);opacity:0}
+#pill img{display:block;width:520px}
+#strip{left:150px;top:870px;width:780px;height:96px;box-sizing:border-box;background:var(--cream);border-radius:48px;box-shadow:0 6px 18px rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;gap:22px;opacity:0}
+#strip span{font:700 34px 'Trebuchet MS',sans-serif;color:var(--brown)}
+#strip img{height:46px;display:block}
+#safe{position:absolute;inset:0;pointer-events:none;z-index:99}
+#safe div{position:absolute;outline:3px dashed #0f0}
+#safe[hidden]{display:none!important}
+#panel{width:310px;flex:none;overflow:auto;color:#fff;font:700 22px sans-serif;background:#1d1a17;border-radius:16px;padding:16px;box-sizing:border-box}
+#panel .sub{font:400 14px sans-serif;color:#bbb;margin-top:4px}
+.mus{display:grid;gap:8px;margin:14px 0}
+.mus label{display:flex;gap:10px;align-items:center;background:rgba(255,255,255,.1);border-radius:12px;padding:10px 14px;font:600 16px sans-serif;cursor:pointer;text-align:left}
+.mus small{display:block;font-weight:400;color:#ccc;font-size:13px}
+.ctl{display:flex;gap:8px;margin-top:4px}
+.ctl button{flex:1;font:700 18px sans-serif;padding:12px;border-radius:30px;border:0;color:#fff;cursor:pointer}
+#go{background:#34A853}#rs{background:#444}
+#seek{width:100%;margin-top:12px;accent-color:#34A853}
+#tm{font:400 13px sans-serif;color:#bbb;font-variant-numeric:tabular-nums}
+@media (max-aspect-ratio:4/5){#wrap{flex-direction:column;padding:8px;gap:8px}#view{max-width:none}#panel{width:auto;max-height:42vh;padding:12px}.mus{margin:8px 0}}
+</style></head><body>
+<div id="wrap"><div id="view"><div id="stage">
+  <div id="scene"></div>
+  {{VIDS}}
+  <div id="layer"></div>
+  <div id="safe" hidden><div style="left:60px;top:230px;width:960px;height:1210px"></div><div style="left:850px;top:900px;width:170px;height:540px;outline-color:#f0f"></div></div>
+</div></div>
+<div id="panel">Japan but in India (food) · v1
+  <div class="sub">{{NOTE}}</div>
+  <div class="mus" id="mpick"></div>
+  <div class="ctl"><button id="go">▶ Play</button><button id="rs">↺ Restart</button></div>
+  <input id="seek" type="range" min="0" max="{{TOTAL}}" step="0.05" value="0"><div id="tm">0.0 / {{TOTAL}} s</div>
+  <label class="sub" style="display:block;margin-top:8px"><input type="checkbox" id="lp" checked> loop</label>
+  <label class="sub" style="display:block"><input type="checkbox" id="sf"> show safe zone</label>
+</div></div>
+<script>
+const MUS={{MUS}};
+const $=id=>document.getElementById(id);
+// segments (s), timed to the voice lines; each plays its own pre-cut clip from 0
+const S={{SEGS}};
+function showClip(){let on=null,ct=0;for(const k in S){if(inS(k)){on=k;ct=t-S[k][0];}}
+  document.querySelectorAll('.vid').forEach(v=>{const me=v.id==='v_'+on;v.style.display=me?'block':'none';
+    if(me){if(Math.abs(v.currentTime-ct)>(playing?0.25:0.02))v.currentTime=ct;if(playing&&v.paused)v.play().catch(()=>{});if(!playing&&!v.paused)v.pause();}else if(!v.paused)v.pause();});}
+const TOTAL={{TOTAL}};
+const clamp=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
+const ease=x=>{x=clamp(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const ramp=(t,a,d)=>clamp((t-a)/d);
+let t=0,playing=false,t0=0,cur=null;
+const inS=k=>t>=S[k][0]&&t<S[k][1];
+// a line shows only while its voice line plays (start a, end b), fades in fast
+const vis=(a,b)=>t>=a&&t<b+0.25?Math.min(1,(t-a)/0.12):0;
+function render(){
+  let html='';
+  const pop=a=>0.8+0.2*ease(ramp(t,a,.25));
+  const inA=(...ks)=>ks.some(inS);
+  const big=(l1,k,l3,a,b,kt,opt={})=>`<div class="stack" style="top:${opt.top||250}px;opacity:${opt.hold?1:vis(a,b)}">
+      ${l1?`<div class="ol D" style="font-size:${opt.s1||78}px">${l1}</div>`:''}
+      <div class="olr D" style="font-size:${opt.ks||136}px;line-height:1.08;transform:scale(${opt.kscale?(t<0.35?1.12-ease(t/0.35)*0.12:1):(opt.hold?1:pop(kt))});opacity:${opt.hold?1:vis(kt,b)}">${k}</div>
+      ${opt.ul?'<div class="uline" style="width:360px;margin:22px 0 6px"></div>':''}
+      ${l3?`<div class="ol T" style="font-size:${opt.s3||60}px;margin-top:6px;opacity:${opt.hold?1:vis(opt.t3||kt+0.5,b)}">${l3}</div>`:''}</div>`;
+  const tag=(n,txt,a,b,top)=>`<div class="stack" style="top:${top||250}px;opacity:${vis(a,b)}"><div class="ol T" style="font-size:52px;margin-bottom:8px">${n}</div><div class="ol D" style="font-size:76px">${txt}</div></div>`;
+  const TP=window.TOPS||{};
+  if(t<4.7)html+=big('Japan\'s 4 famous food rituals?','INDIAN GHAR',`does them <span class="g">every day</span>`,0,4.7,0,{hold:1,ul:1,ks:150,kscale:1,top:TP.hook});
+  if(t>=4.7&&t<9.55){html+=tag('1 of 4','Japan: <span class="g">Bento box</span>',4.85,9.55,TP.bento);html+=big('','STEEL TIFFIN','teen dabbe, <span class="g">poora khana</span>',6.65,9.55,6.65,{top:(TP.bento||250)+190,t3:8.02});}
+  if(t>=9.55&&t<14.55){html+=tag('2 of 4','Japan: <span class="g">Tea ceremony</span>',9.75,14.55,TP.tea);html+=big('','TAPRI CHAI','poured from <span class="g">this high</span>',11.3,14.55,11.3,{top:(TP.tea||250)+190,t3:12.64});}
+  if(t>=14.55&&t<23.45){html+=tag('3 of 4','Japan: <span class="g">Omakase</span>',14.75,23.45,TP.oma);
+    html+=`<div class="stack" style="top:${(TP.oma||250)+185}px;opacity:${t<19.5?vis(16.42,19.5):0}"><div class="ol T" style="font-size:60px">chef decides,<br>you eat <span class="g">one by one</span></div></div>`;
+    html+=big('','MUMMY',`ek garam roti...<br><span class="g">phir ek aur</span>`,19.53,23.45,19.53,{top:(TP.oma||250)+190,ks:150,t3:21.58});}
+  if(t>=23.45&&t<30.1){html+=tag('4 of 4','Japan: <span class="g">Mottainai</span>',23.65,30.1,TP.mott);
+    html+=`<div class="stack" style="top:${(TP.mott||250)+185}px;opacity:${t<27.8?vis(25.1,27.8):0}"><div class="ol T" style="font-size:60px">never <span class="g">waste food</span></div></div>`;
+    html+=big('','KAL KI DAL',`= aaj ka <span class="g">paratha</span>`,27.88,30.1,27.88,{top:(TP.mott||250)+190,ks:140,t3:29.12});}
+  if(t>=30.1)html+=big('Japan gave them <span class="g">fancy names</span>.','WE CALL IT GHAR','',30.3,36,33.82,{top:TP.end,ks:128,ul:1,hold:t>=35.2?1:0});
+  showClip();$('layer').innerHTML=html;
+  $('seek').value=t;$('tm').textContent=t.toFixed(1)+' / '+TOTAL.toFixed(1)+' s';
+}
+function fit(){const v=$('view');const s=Math.min(v.clientWidth/1080,v.clientHeight/1920);$('stage').style.transform=`scale(${s})`}
+addEventListener('resize',fit);fit();
+// music picker: one <audio> per option (voice is mixed in); switching keeps the same moment
+$('mpick').innerHTML=MUS.map((m,i)=>`<label><input type="radio" name="m" value="${i}" ${i?'':'checked'}><span><b>${m.id}</b> ${m.name}<small>${m.note}</small></span></label>`).join('');
+const AU=MUS.map(m=>{const a=new Audio(m.src);a.preload='auto';return a});
+const sel=()=>+document.querySelector('input[name=m]:checked').value;
+function stop(){playing=false;AU.forEach(a=>a.pause());$('go').textContent='▶ Play'}
+function play(){if(t>=TOTAL-0.05)t=0;AU.forEach(a=>a.pause());cur=AU[sel()];cur.currentTime=t;cur.play();t0=performance.now()-t*1000;playing=true;$('go').textContent='❚❚ Pause';loop()}
+function loop(){if(!playing)return;t=(performance.now()-t0)/1000;if(t>=TOTAL){if($('lp').checked){t=0;cur.currentTime=0;cur.play();t0=performance.now()}else{t=TOTAL-0.01;stop()}}render();requestAnimationFrame(loop)}
+document.querySelectorAll('input[name=m]').forEach(r=>r.onchange=()=>{if(playing)play()});
+$('go').onclick=()=>playing?stop():play();
+$('rs').onclick=()=>{t=0;play()};
+$('stage').onclick=()=>playing?stop():play();
+$('seek').oninput=e=>{t=+e.target.value;if(playing)play();else render()};
+$('sf').onchange=e=>$('safe').hidden=!e.target.checked;
+const q=new URLSearchParams(location.hash.slice(1));
+if(q.get('t'))t=+q.get('t');
+if(location.hash.includes('safe')){$('safe').hidden=false;$('sf').checked=true}
+render();
+</script></body></html>
