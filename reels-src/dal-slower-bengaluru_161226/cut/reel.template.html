@@ -78,7 +78,7 @@ function render(){
   let html='';
   const pop=a=>0.8+0.2*ease(ramp(t,a,.25));
   const inA=(...ks)=>ks.some(inS);
-  if(inA('hook1','hook2'))html+=`${ST}">
+  if(inS('hook'))html+=`<div class="stack" style="top:700px;">
       <div class="ol D" style="font-size:84px">Dal takes</div>
       <div class="olr D" style="font-size:150px;line-height:1.0">LONGER</div>
       <div class="uline" style="width:300px;margin:6px 0 8px"></div>
@@ -95,7 +95,7 @@ function render(){
       <div class="ol D" style="font-size:72px">So water boils at</div>
       <div class="olr D" style="font-size:170px;line-height:1.0;transform:scale(${pop(10.95)});opacity:${vis(10.95,12.7)}">~97°C</div>
       <div class="ol T" style="font-size:72px;margin-top:6px;opacity:${vis(10.1,12.7)}">not <s>100°C</s></div></div>`;
-  if(inS('slow'))html+=`${ST}opacity:${vis(12.95,16.85)}">
+  if(inA('slow1','slow2'))html+=`${ST}opacity:${vis(12.95,16.85)}">
       <div class="ol D" style="font-size:72px">Boiling, but not as hot</div>
       <div class="olr D" style="font-size:120px;line-height:1.02;transform:scale(${pop(15.3)});opacity:${vis(15.3,16.85)}">DAL COOKS<br>SLOWER</div></div>`;
   if(inS('leh'))html+=`${ST}opacity:${vis(17.15,20.1)}">
@@ -104,7 +104,7 @@ function render(){
   if(inS('water'))html+=`${ST}opacity:${vis(20.4,24.7)}">
       <div class="ol D" style="font-size:72px">Hard borewell water</div>
       <div class="olr D" style="font-size:124px;line-height:1.02;transform:scale(${pop(23.2)});opacity:${vis(23.2,24.7)}">SLOWS IT<br>MORE</div></div>`;
-  if(inA('fix1','fix2'))html+=`${ST}"><div class="badge" style="transform:scale(${pop(25.05)})">FIX</div>
+  if(inS('fix'))html+=`${ST}"><div class="badge" style="transform:scale(${pop(25.05)})">FIX</div>
       <div class="ol D" style="font-size:84px;opacity:${vis(26.4,28.95)}">Soak 30 min</div>
       <div class="olr D" style="font-size:130px;transform:scale(${pop(27.6)});opacity:${vis(27.6,28.95)}">+1 WHISTLE</div></div>`;
   if(inS('end'))html+=`${ST}opacity:${vis(29.3,33.6)}">
