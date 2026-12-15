@@ -5,7 +5,7 @@ import subprocess,sys,os,json
 W=int(sys.argv[1]) if len(sys.argv)>1 else 720; H=W*16//9; Q='24' if W<1000 else '17'
 S=json.load(open('cut/segments.json'))
 # key: (still or clip, clip start, steam overlay?, push-in focus y)
-SRC={'hook1':('hookman',0,1,.45),'hook2':('src/stock/c006_dal_flow.mp4',0.5,0,.5),'up':('city',0,0,.5),'air':('src/stock/mixkit_182_bubbles.mp4',2.0,0,.5),
+SRC={'hook1':('hookman',0,1,.45),'hook2':('src/stock/c006_dal_flow.mp4',0.5,0,.5),'up':('city',0,0,.5),'air':('boilpot',0,1,.5),
  'boil':('thermo',0,1,.55),'slow':('grain',0,1,.5),'leh':('leh',0,0,.5),'water':('tap',0,0,.5),'fix1':('soak',0,0,.5),'fix2':('whistle',0,1,.4),
  'end':('src/stock/c001_dal_rice_flow.mp4',0,0,.5)}
 GR="colorbalance=rs=.03:gs=.01:bs=-.04:rm=.03:bm=-.03,eq=saturation=1.05:contrast=1.03:gamma=1.02"

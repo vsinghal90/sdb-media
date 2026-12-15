@@ -73,7 +73,7 @@ let t=0,playing=false,t0=0,cur=null;
 const inS=k=>t>=S[k][0]&&t<S[k][1];
 const vis=(a,b)=>t>=a&&t<b+0.25?Math.min(1,(t-a)/0.12):0;
 // owner rule 3 Dec: every text block centred on the frame (x 60-1020, centre 540)
-const ST='<div class="stack" style="top:250px;';
+const ST='<div class="stack" style="top:290px;';
 function render(){
   let html='';
   const pop=a=>0.8+0.2*ease(ramp(t,a,.25));
@@ -83,18 +83,18 @@ function render(){
       <div class="olr D" style="font-size:150px;line-height:1.0">LONGER</div>
       <div class="uline" style="width:300px;margin:6px 0 8px"></div>
       <div class="ol D" style="font-size:84px">in Bengaluru?</div>
-      <div class="ol T" style="font-size:60px;margin-top:16px;opacity:1">Blame the <span class="g">HEIGHT</span></div></div>`;
+      <div class="ol T" style="font-size:74px;margin-top:16px;opacity:1">Blame the <span class="g">HEIGHT</span></div></div>`;
   if(inS('up'))html+=`${ST}opacity:${vis(3.5,6.6)}">
       <div class="ol D" style="font-size:72px">Bengaluru sits</div>
       <div class="olr D" style="font-size:150px;transform:scale(${pop(5.1)});opacity:${vis(5.1,6.6)}">~900 m</div>
-      <div class="ol T" style="font-size:54px;opacity:${vis(5.1,6.6)}">above the sea</div></div>`;
+      <div class="ol T" style="font-size:72px;opacity:${vis(5.1,6.6)}">above the sea</div></div>`;
   if(inS('air'))html+=`${ST}opacity:${vis(6.8,9.3)}">
       <div class="ol D" style="font-size:72px">Up here, air pressure is</div>
       <div class="olr D" style="font-size:150px;transform:scale(${pop(8.55)})">LOWER</div></div>`;
   if(inS('boil'))html+=`${ST}opacity:${vis(9.5,12.7)}">
       <div class="ol D" style="font-size:72px">So water boils at</div>
       <div class="olr D" style="font-size:170px;line-height:1.0;transform:scale(${pop(10.95)});opacity:${vis(10.95,12.7)}">~97°C</div>
-      <div class="ol T" style="font-size:56px;margin-top:6px;opacity:${vis(10.1,12.7)}">not <s>100°C</s></div></div>`;
+      <div class="ol T" style="font-size:72px;margin-top:6px;opacity:${vis(10.1,12.7)}">not <s>100°C</s></div></div>`;
   if(inS('slow'))html+=`${ST}opacity:${vis(12.95,16.85)}">
       <div class="ol D" style="font-size:72px">Boiling, but not as hot</div>
       <div class="olr D" style="font-size:120px;line-height:1.02;transform:scale(${pop(15.3)});opacity:${vis(15.3,16.85)}">DAL COOKS<br>SLOWER</div></div>`;
