@@ -15,7 +15,7 @@ for k,(a,b,sp) in S.items():
   if 'img' in sp:  # still with a slow push/pull (Ken Burns) until a Wan clip replaces it
     z0,z1=sp['z0'],sp['z1']; cx,cy=sp.get('cx',.5),sp.get('cy',.5)
     zp=f"zoompan=z='{z0}+({z1}-{z0})*on/{fr}':x='max(0,min(iw-iw/zoom,iw*{cx}-iw/zoom/2))':y='max(0,min(ih-ih/zoom,ih*{cy}-ih/zoom/2))':d={fr+3}:s={W}x{H}:fps=30"
-    fc=f"[0]scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},{zp},{GRADE}[v0];[1]scale={W}:{H}[d];[v0][d]overlay=0:0[v]"
+    fc=f"[0]{'gblur=sigma=1.6,' if sp.get('blur') else ''}scale={W*2}:{H*2}:force_original_aspect_ratio=increase,crop={W*2}:{H*2},{zp},{GRADE}[v0];[1]scale={W}:{H}[d];[v0][d]overlay=0:0[v]"
     subprocess.run(['ffmpeg','-v','error','-y','-loop','1','-i',sp['img'],'-i','cut/textdark.png','-filter_complex',fc,'-map','[v]','-t',f'{ln:.2f}','-c:v','libx264','-crf',Q,'-preset','medium','-pix_fmt','yuv420p','-movflags','+faststart',out],check=True)
     print(k,'img ok',flush=True); continue
   # upscale 2x, then animated crop via zoompan-like crop expressions
