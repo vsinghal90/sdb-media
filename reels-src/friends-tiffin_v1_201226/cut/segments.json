@@ -1,0 +1,5 @@
+{"open":[0,5.95,{"clip":"src/ai/office.mp4","st":0.0,"z":1.12,"cy":0.5}],
+"bored":[5.95,9.75,{"clip":"src/ai/aloo_still.mp4","st":0,"z":1.12,"cy":0.5,"zp":0.12}],
+"rajma":[9.75,12.95,{"clip":"src/ai/rajma_still.mp4","st":0,"z":1.12,"cy":0.5,"zp":0.14}],
+"kitchen":[12.95,20.45,{"clip":"src/ai/kitchen.mp4","st":0.0,"z":1.12,"cy":0.5}],
+"twist":[20.45,28.5,{"clip":"src/ai/office.mp4","st":4.6,"z":1.12,"cy":0.5,"speed":0.68}]}
