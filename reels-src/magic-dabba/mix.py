@@ -40,7 +40,7 @@ def say(k,f,tempo,g=1):
     x=load(f'vo/Harshad_{k}.wav',f'atempo={tempo}');add(V,x,f,g);i=int(f/30*SR);act[max(0,i-int(.08*SR)):i+len(x)]=1;print(k,f,'->',round(f+len(x)/SR*30,1))
 say('hook3',2,1.0);say('daalo2',82,1.0);say('dhakkan',117,1.12);say('hilao',148,1.0)
 say('lo',209,1.08);say('kahan',290,1.08)
-OFF=.021+36*60/88.05;M=load('aud/P23.mp3','atempo=1.0222',ss=OFF,t=END/30*1.03+.3)[:N]
+OFF=.056+28*60/89.9;M=load('aud/P34.mp3','atempo=1.0011',ss=OFF,t=END/30+.3)[:N]
 duck=np.convolve(act,np.hanning(int(.22*SR))/np.hanning(int(.22*SR)).sum(),'same')
 env=1-.62*duck;f=np.arange(N)/SR*30;env*=np.interp(f,[179,182,201,204],[1,.12,.12,1]);env*=np.interp(f,[0,1,END-10,END],[.6,1,1,.35])
 rms=lambda x:np.sqrt((x[np.abs(x)>1e-4]**2).mean())
