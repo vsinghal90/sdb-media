@@ -1,0 +1,82 @@
+gemini-flash-lite-latest: 1) It suggests that making aloo paratha could be as easy as shaking ingredients in a container, and nothing is confusing.
+
+2)
+- 00:00 - काश आलू पराठा इतना आसान होता!
+- 00:02 - सब डालो!
+- 00:03 - ढक्कन बंद!
+- 00:04 - और हिलाओ!
+- 00:06 - लो जी! गरमा गरम आलू पराठा!
+- 00:09 - पर ये डब्बा मिलता कहाँ है?
+
+3)
+- Direction: 80 (Too reliant on repetitive stop-motion tropes without real novelty).
+- Picture: 75 (Lacks visual fidelity; heavily reliant on graphic overlays).
+- Edit: 80 (Fast pacing, but choppy transitions compromise smoothness).
+- Music: 70 (Generic upbeat loop, lacks emotional resonance).
+- Voice: 75 (Monotonous tone, lacks dynamic expression).
+- Sound effects: 80 (Standard Foley effects, lacks immersive depth).
+- Text: 85 (Clean typography, but placement obstructs key visuals).
+- Hook: 80 (Starts with a common query, but lacks a compelling visual payoff).
+
+4)
+- 00:00 - Ingredients magically appear via stop-motion animation, looking fake.
+- 00:03 - Text and speech sync issues (slight lag).
+- 00:06 - Audio balance issues (music slightly overpowers the voice).
+
+5) 78.13
+gemini-flash-lite-latest: As a strict film critic and a cold viewer seeing this format for the first time, here is my review of the reel:
+
+1) **Core Message & Confusion:** It's saying making aloo paratha is as easy as putting ingredients in a box and shaking it. Nothing is confusing about the narrative, though the physics of raw ingredients magically turning into a cooked paratha inside a sealed tin is completely bizarre.
+
+2) **Transcription (Devanagari):**
+* 00:00 - 00:02: काश आलू पराठा इतना आसान होता!
+* 00:02 - 00:03: सब डालो!
+* 00:03 - 00:04: ढक्कन बंद!
+* 00:04 - 00:06: और हिलाओ!
+* 00:06 - 00:09: लो जी, गरमा गरम आलू पराठा!
+* 00:09 - 00:11: पर ये डब्बा मिलता कहाँ है?
+
+3) **Scores & Reasons:**
+* **Direction:** 40/100 (Lazy reliance on cheap 3D asset drops and a jump-cut transformation instead of practical cooking.)
+* **Picture:** 50/100 (Flat, sterile lighting and unconvincing floating vector-like graphics dropping into a bowl.)
+* **Edit:** 60/100 (Basic chronological cutting, but relies on abrupt jumps to cover up the logical impossibility of the transformation.)
+* **Music:** 75/100 (Generic upbeat loop, lacks any punchy comedic timing for the reveal.)
+* **Voice:** 70/100 (Monotonous commercial voiceover with zero genuine culinary enthusiasm.)
+* **Sound Effects:** 45/100 (Unsynchronised, cheap stock "whooshes" and clanks that don't match the tactile weight of the objects.)
+* **Text:** 60/100 (Basic bold font with standard drop shadows; readable, but entirely uninspired.)
+* **Hook:** 85/100 (The wishful thinking of "I wish aloo paratha was this easy" is a universally relatable hook.)
+
+4) **Fault List:**
+* 00:00 - 00:01: Flour pours down with zero weight or dust dispersion, looking entirely fake.
+* 00:01 - 00:02: Potatoes drop in from the side as 2D floating cutouts rather than physical objects.
+* 00:02 - 00:03: Green chillies and curd appear out of nowhere with jarring vector animation.
+* 00:04 - 00:06: The spinning lid animation has a rigid, computer-generated feel with no motion blur or realism.
+* 00:06 - 00:07: Instant magical cut from raw ingredients to a fully cooked, buttered paratha—completely detached from reality.
+
+5) **Overall Score:** 54.0/100
+gemini-flash-lite-latest: 1) It claims making Aloo Paratha is as simple as shaking raw ingredients in a tin, with nothing confusing about the premise.
+
+2) 
+0:00 - काश आलू पराठा इतना आसान होता!
+0:02 - सब डालो!
+0:04 - ढक्कन बंद!
+0:05 - और हिलाओ!
+0:07 - लो जी! गरमा गरम आलू पराठा!
+0:10 - पर यह डब्बा मिलता कहाँ है?
+
+3) 
+Direction: 60 - Lazy conceptualization, relying entirely on cheap 3D modeling tricks rather than actual culinary presentation.
+Picture: 55 - The 3D animation looks exceptionally fake, amateurish, and completely unconvincing as food prep.
+Edit: 70 - Adequate pacing to keep the short attention span of a vertical reel, but disjointed due to poor asset integration.
+Music: 65 - Generic, highly repetitive royalty-free stock track typical of low-effort social media videos.
+Voice: 80 - Crisp voiceover delivery, though slightly too dramatic for a joke commercial.
+Sound Effects: 75 - Crisp ASDF-style sound design, but overly exaggerated for the simple visual actions.
+Text: 85 - Readable fonts and contrasting colors work well, despite minor stylistic clutter.
+Hook: 85 - Instantly grabs attention by posing an exaggerated, wishful scenario about cooking.
+
+4) 
+0:00 - 0:02 - Fake-looking 3D assets drop unrealistically into the metal bowl.
+0:02 - 0:03 - Ingredients appear to clip through each other awkwardly due to poor physics simulation.
+0:05 - 0:06 - The covered metal container shakes with a frozen, rigid motion devoid of organic weight.
+
+5) 67.2
